@@ -1,28 +1,22 @@
-# Wittney Mike-Nwoke | Analytics Portfolio
+# Data Visualization & Storytelling
 
-**Business Analytics & AI • Finance • Data Storytelling**
+**Wittney Mike-Nwoke** | Master of Business Analytics and Artificial Intelligence, Ontario Tech University
 
-I am a Master of Business Analytics and Artificial Intelligence candidate at Ontario Tech University, a Chartered Accountant (ICAN), and a former PwC audit and assurance professional. My work brings together financial and business judgement, analytical thinking, and clear visual communication to solve practical problems.
+A collection of four visual storytelling projects exploring labour markets, public health, consumer behaviour and applied AI. Each project combines research, visual design and narrative structure to communicate evidence clearly.
 
-## Selected projects
+## Featured projects
 
-| Project | Focus |
-| --- | --- |
-| [Degree in Hand, Job Still Pending](projects/youth-unemployment/) | Youth unemployment and visual storytelling |
-| [Beyond the Pink Ribbon](projects/breast-cancer/) | Healthcare data visualization and infographic redesign |
-| [Big Pharma vs. Big Food](projects/glp1-food-industry/) | Consumer behaviour and business strategy |
-| [The Other Side of the Waiting Room](projects/ontario-healthcare-ai/) | AI and healthcare workforce challenges |
-| [Canadian Road Safety Analysis](projects/canada-road-safety/) | Python, data processing and exploratory analysis |
+| Project | Format | Focus |
+| --- | --- | --- |
+| [Degree in Hand, Job Still Pending](projects/youth-unemployment/) | Storyboard | Youth unemployment and the transition from education to work |
+| [Beyond the Pink Ribbon](projects/breast-cancer/) | Infographic redesign | Breast cancer in Canada, survival and incidence |
+| [Big Pharma vs. Big Food](projects/glp1-food-industry/) | Persuasive infographic | GLP-1 medications and changing food consumption |
+| [More Time to Care](projects/ontario-healthcare-ai/) | Data story | AI and Ontario's healthcare workforce shortage |
 
-## Skills & interests
+## Design approach
 
-- **Analytics:** Python, pandas, data preparation, exploratory analysis and quantitative reasoning
-- **Visualization:** Chart selection, information design, visual storytelling and PowerPoint
-- **Business & finance:** Financial analysis, audit and assurance, process evaluation and risk assessment
-- **Applied AI:** Business applications of artificial intelligence and evidence-led decision-making
+Research and source evaluation · Chart selection · Visual hierarchy · Narrative development · Iterative design · Audience-centred communication
 
-## About this portfolio
+Each project page introduces the final design and, where available, explains the design process and iterations. The healthcare data story is a collaborative Group Deer project.
 
-This collection showcases selected graduate coursework and applied projects. Group projects are identified as collaborative work. Project documentation is available in each folder; original deliverables are being added separately.
-
-[Connect with me on LinkedIn](https://www.linkedin.com/in/wittneymikenwoke/)
+[LinkedIn](https://www.linkedin.com/in/wittneymikenwoke/)

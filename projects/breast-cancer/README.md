@@ -1,17 +1,28 @@
 # Beyond the Pink Ribbon
 
-**Infographic redesign · Public health**
+**Infographic redesign | Public health | Data visualization**
 
-A redesign of the Canadian Breast Cancer Network's original infographic, making the evidence easier to compare and interpret.
+## Objective
 
-## Final design
+Redesign the Canadian Breast Cancer Network's original infographic to make breast cancer evidence easier to compare and interpret.
 
-The redesigned infographic combines stage-specific survival bars, an indexed age-incidence comparison for 2001 and 2019, global context and warning signs. Women aged 20–29 showed the greatest relative increase among the three age groups, while women aged 40–49 had the highest absolute incidence rate.
+## Findings and design decisions
 
-## Design process
+- Stage-specific survival bars highlight differences in outcomes.
+- An indexed age-incidence comparison for 2001 and 2019 distinguishes relative change from absolute incidence: women aged 20–29 had the largest relative increase among the three groups, while women aged 40–49 had the highest absolute incidence.
+- Global context and warning signs connect the evidence to public awareness.
 
-The complete case study includes the original infographic (credited to the Canadian Breast Cancer Network), the final redesign, design rationale and two handwritten sketch stages.
+The case study includes the original infographic (credited to the Canadian Breast Cancer Network), the final redesign, design rationale and handwritten sketches.
 
-**Sources:** Canadian Cancer Society, Statistics Canada and World Health Organization.
+## Final infographic
 
-**Deliverables:** `beyond-the-pink-ribbon-design-case-study.pdf` and `beyond-the-pink-ribbon-final.png` (upload pending).
+![Beyond the Pink Ribbon final infographic](beyond-the-pink-ribbon-final.png)
+
+## Deliverables
+
+- [Design case study and iterations (PDF)](beyond-the-pink-ribbon-design-case-study.pdf)
+- [Final infographic (PNG)](beyond-the-pink-ribbon-final.png)
+
+**Sources:** Canadian Cancer Society, Statistics Canada and World Health Organization, as documented in the project.
+
+[Back to portfolio](../../README.md)

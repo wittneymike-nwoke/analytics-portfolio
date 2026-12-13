@@ -1,22 +1,33 @@
-# Data Visualization & Storytelling
+# Wittney Mike-Nwoke | Analytics Portfolio
 
-**Wittney Mike-Nwoke** | Master of Business Analytics and Artificial Intelligence, Ontario Tech University
+**Business Analytics & AI graduate student · Chartered Accountant · Former PwC Assurance professional**
 
-A collection of four visual storytelling projects exploring labour markets, public health, consumer behaviour and applied AI. Each project combines research, visual design and narrative structure to communicate evidence clearly.
+I combine a background in accounting, audit and assurance with graduate studies in Business Analytics and Artificial Intelligence at Ontario Tech University. My interests include business intelligence, applied analytics, operational improvement and data-driven decision-making.
 
 ## Featured projects
 
-| Project | Format | Focus |
+| Project | Domain | Skills demonstrated |
 | --- | --- | --- |
-| [Degree in Hand, Job Still Pending](projects/youth-unemployment/) | Storyboard | Youth unemployment and the transition from education to work |
-| [Beyond the Pink Ribbon](projects/breast-cancer/) | Infographic redesign | Breast cancer in Canada, survival and incidence |
-| [Big Pharma vs. Big Food](projects/glp1-food-industry/) | Persuasive infographic | GLP-1 medications and changing food consumption |
-| [More Time to Care](projects/ontario-healthcare-ai/) | Data story | AI and Ontario's healthcare workforce shortage |
+| [Degree in Hand, Job Still Pending](projects/youth-unemployment/) | Labour markets | Storyboarding, chart selection, narrative design |
+| [Beyond the Pink Ribbon](projects/breast-cancer/) | Public health | Comparative visualization, infographic redesign, source evaluation |
+| [Big Pharma vs. Big Food](projects/glp1-food-industry/) | Consumer behaviour & strategy | Market research, persuasive visualization, business implications |
+| [More Time to Care](projects/ontario-healthcare-ai/) | Healthcare operations & AI | Data storytelling, AI use cases, collaborative problem-solving |
 
-## Design approach
+## Selected visuals
+
+### Beyond the Pink Ribbon
+[![Breast cancer infographic](projects/breast-cancer/beyond-the-pink-ribbon-final.png)](projects/breast-cancer/)
+
+### Big Pharma vs. Big Food
+[![GLP-1 and food industry infographic](projects/glp1-food-industry/big-pharma-vs-big-food-final.png)](projects/glp1-food-industry/)
+
+### More Time to Care
+[![Ontario healthcare AI data story](projects/ontario-healthcare-ai/more-time-to-care-final.png)](projects/ontario-healthcare-ai/)
+
+## Approach
 
 Research and source evaluation · Chart selection · Visual hierarchy · Narrative development · Iterative design · Audience-centred communication
 
-Each project page introduces the final design and, where available, explains the design process and iterations. The healthcare data story is a collaborative Group Deer project.
+These projects were developed through graduate coursework. Each project page provides context, design decisions and available deliverables. More Time to Care is collaborative coursework by Group Deer; the other projects are presented as individual coursework.
 
-[LinkedIn](https://www.linkedin.com/in/wittneymikenwoke/)
+[Connect with me on LinkedIn](https://www.linkedin.com/in/wittneymikenwoke/)

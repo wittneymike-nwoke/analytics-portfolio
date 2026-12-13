@@ -1,19 +1,17 @@
 # Beyond the Pink Ribbon
 
-## Project overview
-An evidence-led redesign of a Canadian breast cancer awareness infographic. The objective was to make comparisons clearer while retaining the original public-health message.
+**Infographic redesign · Public health**
 
-## Design approach
-The redesign introduces stage-specific survival comparisons for women and men, age-specific incidence comparisons, a clear reading sequence and source notes beside the relevant evidence.
+A redesign of the Canadian Breast Cancer Network's original infographic, making the evidence easier to compare and interpret.
 
-## Key insight
-Among the three age groups examined, women aged 20–29 experienced the largest relative increase in incidence between 2001 and 2019, while women aged 40–49 had the highest absolute incidence rates. These are historical comparisons, not current incidence rates.
+## Final design
 
-## Sources
-Canadian Cancer Society, Statistics Canada, World Health Organization and the Canadian Breast Cancer Network (original infographic).
+The redesigned infographic combines stage-specific survival bars, an indexed age-incidence comparison for 2001 and 2019, global context and warning signs. Women aged 20–29 showed the greatest relative increase among the three age groups, while women aged 40–49 had the highest absolute incidence rate.
 
-## Skills demonstrated
-Data interpretation, chart selection, visual hierarchy, typography and iterative design.
+## Design process
 
-## Deliverable
-Final infographic, sketches and design rationale (to be added).
+The complete case study includes the original infographic (credited to the Canadian Breast Cancer Network), the final redesign, design rationale and two handwritten sketch stages.
+
+**Sources:** Canadian Cancer Society, Statistics Canada and World Health Organization.
+
+**Deliverables:** `beyond-the-pink-ribbon-design-case-study.pdf` and `beyond-the-pink-ribbon-final.png` (upload pending).

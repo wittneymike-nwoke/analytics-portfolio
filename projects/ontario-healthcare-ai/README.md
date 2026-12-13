@@ -4,23 +4,11 @@
 
 Group Deer · Collaborative coursework · Ontario Tech University
 
-**Assignment 4 — Data story**
-
-[View designed case study](index.html)
-
 ## Business question
 
 Where could AI help relieve pressure on Ontario’s healthcare workforce?
 
 A collaborative eight-panel data story contrasting the patient experience with staffing pressures and physician burnout, exploring AI as a support for care delivery.
-
-## Audience
-
-Healthcare leaders, policymakers and general readers
-
-## Evidence spotlight
-
-**5.5 → 1.4 min** — Documentation time per visit in the primary-care simulation shown in the story.
 
 ## Final deliverable
 
@@ -37,14 +25,6 @@ AI may help redirect time toward patient care when integrated into suitable work
 ## Interpretation and limitations
 
 The project explores potential applications; it does not claim to have deployed an AI system or measured clinical impact.
-
-## Design rationale
-
-Two fictional characters anchor an eight-panel sequence. Comparative staffing bars and burnout measures establish the operational problem before introducing forecasting, documentation assistance and patient-data safeguards.
-
-## Critical reflection
-
-The illustrative time saving is from a primary-care simulation, not a measured result of this project or proof of emergency-department performance. AI is framed as a support for staff, not a replacement for workforce investment. This is Group Deer’s collaborative work.
 
 ## Skills demonstrated
 

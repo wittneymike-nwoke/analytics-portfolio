@@ -4,11 +4,23 @@
 
 Individual coursework · Ontario Tech University
 
+**Assignment 3 — Persuasive infographic**
+
+[View designed case study](index.html)
+
 ## Business question
 
 How might GLP-1 medications reshape consumer food demand?
 
 An evidence-led business narrative linking the growth of appetite-suppressing medications to consumer spending signals and potential food-industry responses.
+
+## Audience
+
+Food-industry decision-makers and business readers
+
+## Evidence spotlight
+
+**−5.3%** — Grocery spending change in the US household study summarized in the infographic.
 
 ## Final deliverable
 
@@ -25,6 +37,14 @@ Smaller portions, product innovation and more targeted marketing are potential s
 ## Interpretation and limitations
 
 Awareness is not medication uptake, and self-reported spending scores are not measured revenue changes. Strategic implications are hypotheses, not revenue forecasts.
+
+## Design rationale
+
+The five-section sequence progresses from pharmaceutical market growth to awareness, spending and strategic responses. A line chart shows growth over time, a ranked bar chart compares awareness changes, and diverging bars show contrasting spending signals.
+
+## Critical reflection
+
+A persuasive business narrative is stronger when the units and evidence boundaries remain explicit. The $100 receipt is illustrative; the category-level adjusted scores are self-reported, not revenue changes. Product examples are illustrative strategic responses.
 
 ## Skills demonstrated
 

@@ -6,11 +6,15 @@ I bring a finance and assurance background to business analytics, combining evid
 
 [LinkedIn](https://www.linkedin.com/in/wittneymikenwoke/) · [Portfolio website source](index.html)
 
+**Visualization & Storytelling · Graduate portfolio · Ontario Tech University · 2026**
+
 ## Selected work
 
 Explore the business question, analytical approach, findings, design decisions and supporting deliverables in each case study.
 
 ### 01 · What Data Hides?
+
+*Assignment 1 — Storyboard*
 
 **Labour market analytics** · Explainer video storyboard
 
@@ -22,6 +26,8 @@ What does the headline unemployment rate leave out? A six-scene story follows a 
 
 ### 02 · Beyond the Pink Ribbon
 
+*Assignment 2 — Infographic redesign*
+
 **Public health analytics** · Infographic redesign
 
 How can health statistics be redesigned to make comparisons clearer? A redesign of a Canadian Breast Cancer Network infographic, focusing on clearer comparisons, visual hierarchy and responsible communication of breast cancer evidence.
@@ -31,6 +37,8 @@ How can health statistics be redesigned to make comparisons clearer? A redesign 
 [View case study](projects/breast-cancer/) · [View final visual](projects/breast-cancer/beyond-the-pink-ribbon-final.png)
 
 ### 03 · Big Pharma vs. Big Food
+
+*Assignment 3 — Persuasive infographic*
 
 **Consumer and market intelligence** · Persuasive infographic
 
@@ -42,6 +50,8 @@ How might GLP-1 medications reshape consumer food demand? An evidence-led busine
 
 ### 04 · More Time to Care
 
+*Assignment 4 — Data story*
+
 **Healthcare operations & AI** · Collaborative data story
 
 Where could AI help relieve pressure on Ontario’s healthcare workforce? A collaborative eight-panel data story contrasting the patient experience with staffing pressures and physician burnout, exploring AI as a support for care delivery.
@@ -49,6 +59,10 @@ Where could AI help relieve pressure on Ontario’s healthcare workforce? A coll
 [<img src="projects/ontario-healthcare-ai/more-time-to-care-final.png" width="420" alt="More Time to Care — final visualization">](projects/ontario-healthcare-ai/)
 
 [View case study](projects/ontario-healthcare-ai/) · [View final visual](projects/ontario-healthcare-ai/more-time-to-care-final.png)
+
+## Portfolio reflection
+
+The projects progress from explanation to redesign, persuasion and narrative storytelling. Across all four, the goal is to make evidence accessible without sacrificing context: define the audience, choose the evidence, select an appropriate visual form, test the interpretation and refine the story.
 
 ## Capabilities
 

@@ -1,34 +1,44 @@
 # Big Pharma vs. Big Food
 
-**Persuasive infographic | Consumer behaviour | Business strategy**
+**Consumer and market intelligence | Persuasive infographic**
+
+Individual coursework · Ontario Tech University
 
 ## Business question
 
-How are GLP-1 medications changing what consumers buy and eat, and how might food companies respond?
+How might GLP-1 medications reshape consumer food demand?
 
-## Analytical focus
+An evidence-led business narrative linking the growth of appetite-suppressing medications to consumer spending signals and potential food-industry responses.
 
-The visual narrative connects market growth, international awareness, household spending and food companies' strategic responses. It distinguishes awareness from actual medication use and self-reported spending scores from measured revenue changes.
+## Final deliverable
 
-## Business implications
+![Big Pharma vs. Big Food — final visual](big-pharma-vs-big-food-final.png)
 
-Changing consumer appetites may encourage food businesses to reconsider portion sizes, product development and marketing. These are strategic opportunities, not guaranteed outcomes.
+## Analytical and design approach
 
-## Design process
+Synthesize secondary market research, international awareness measures and household spending signals; develop the infographic from a concept sketch through digital prototypes to final design.
 
-1. Concept sketch: establish the narrative and visual comparisons.
-2. Digital prototype: develop charts and business implications.
-3. Final design: refine hierarchy, typography, annotations and source labels.
+## Key insight
 
-## Final infographic
+Smaller portions, product innovation and more targeted marketing are potential strategic responses to evolving consumer preferences.
 
-![Big Pharma vs. Big Food final infographic](big-pharma-vs-big-food-final.png)
+## Interpretation and limitations
 
-## Deliverables
+Awareness is not medication uptake, and self-reported spending scores are not measured revenue changes. Strategic implications are hypotheses, not revenue forecasts.
 
-- [Design iterations (PDF)](big-pharma-vs-big-food-design-iterations.pdf)
+## Skills demonstrated
+
+Market research · Business analysis · Persuasive visualization · Evidence synthesis
+
+## Project files
+
 - [Final infographic (PNG)](big-pharma-vs-big-food-final.png)
+- [Design iterations (PDF)](big-pharma-vs-big-food-design-iterations.pdf)
 
-Source labels and supporting evidence are included in the project deliverables.
+## Evidence and attribution
+
+Source labels and supporting evidence are included in the final infographic and design iterations.
+
+Individual graduate coursework.
 
 [Back to portfolio](../../README.md)

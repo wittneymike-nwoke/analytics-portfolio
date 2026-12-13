@@ -1,36 +1,71 @@
-# Wittney Mike-Nwoke | Analytics Portfolio
+# Wittney Mike-Nwoke
 
-**Business Analytics & AI graduate student · Chartered Accountant · Former PwC Assurance professional**
+**Business Analytics & AI | Chartered Accountant | Former PwC Assurance Professional**
 
-I combine a background in accounting, audit and assurance with graduate studies in Business Analytics and Artificial Intelligence at Ontario Tech University. My interests include business intelligence, applied analytics, operational improvement and data-driven decision-making.
+I bring a finance and assurance background to business analytics, combining evidence-based problem-solving, financial and operational judgment, and clear communication. I am pursuing graduate studies in Business Analytics and Artificial Intelligence at Ontario Tech University, with interests in business intelligence, operations analytics and applied AI.
 
-## Featured projects
+[LinkedIn](https://www.linkedin.com/in/wittneymikenwoke/) · [Portfolio website source](index.html)
 
-| Project | Domain | Skills demonstrated |
+## Selected work
+
+Explore the business question, analytical approach, findings, design decisions and supporting deliverables in each case study.
+
+### 01 · What Data Hides?
+
+**Labour market analytics** · Explainer video storyboard
+
+What does the headline unemployment rate leave out? A six-scene story follows a fictional recent graduate through repeated job applications and eventual withdrawal from the labour force.
+
+[<img src="projects/youth-unemployment/what-data-hides-final-storyboard.png" width="420" alt="What Data Hides? — final visualization">](projects/youth-unemployment/)
+
+[View case study](projects/youth-unemployment/) · [View final visual](projects/youth-unemployment/what-data-hides-final-storyboard.png)
+
+### 02 · Beyond the Pink Ribbon
+
+**Public health analytics** · Infographic redesign
+
+How can health statistics be redesigned to make comparisons clearer? A redesign of a Canadian Breast Cancer Network infographic, focusing on clearer comparisons, visual hierarchy and responsible communication of breast cancer evidence.
+
+[<img src="projects/breast-cancer/beyond-the-pink-ribbon-final.png" width="420" alt="Beyond the Pink Ribbon — final visualization">](projects/breast-cancer/)
+
+[View case study](projects/breast-cancer/) · [View final visual](projects/breast-cancer/beyond-the-pink-ribbon-final.png)
+
+### 03 · Big Pharma vs. Big Food
+
+**Consumer and market intelligence** · Persuasive infographic
+
+How might GLP-1 medications reshape consumer food demand? An evidence-led business narrative linking the growth of appetite-suppressing medications to consumer spending signals and potential food-industry responses.
+
+[<img src="projects/glp1-food-industry/big-pharma-vs-big-food-final.png" width="420" alt="Big Pharma vs. Big Food — final visualization">](projects/glp1-food-industry/)
+
+[View case study](projects/glp1-food-industry/) · [View final visual](projects/glp1-food-industry/big-pharma-vs-big-food-final.png)
+
+### 04 · More Time to Care
+
+**Healthcare operations & AI** · Collaborative data story
+
+Where could AI help relieve pressure on Ontario’s healthcare workforce? A collaborative eight-panel data story contrasting the patient experience with staffing pressures and physician burnout, exploring AI as a support for care delivery.
+
+[<img src="projects/ontario-healthcare-ai/more-time-to-care-final.png" width="420" alt="More Time to Care — final visualization">](projects/ontario-healthcare-ai/)
+
+[View case study](projects/ontario-healthcare-ai/) · [View final visual](projects/ontario-healthcare-ai/more-time-to-care-final.png)
+
+## Capabilities
+
+| Business & finance | Analytics & AI | Communication |
 | --- | --- | --- |
-| [What Data Hides?](projects/youth-unemployment/) | Labour markets | Storyboarding, chart selection, narrative design |
-| [Beyond the Pink Ribbon](projects/breast-cancer/) | Public health | Comparative visualization, infographic redesign, source evaluation |
-| [Big Pharma vs. Big Food](projects/glp1-food-industry/) | Consumer behaviour & strategy | Market research, persuasive visualization, business implications |
-| [More Time to Care](projects/ontario-healthcare-ai/) | Healthcare operations & AI | Data storytelling, AI use cases, collaborative problem-solving |
+| Audit and assurance, financial analysis, risk assessment | Data interpretation, exploratory analysis, market research, AI use-case evaluation | Chart selection, information design, data storytelling, stakeholder communication |
 
-## Selected visuals
+Developing additional technical skills through graduate coursework, including Python and data analysis. The projects above demonstrate applied research and visual communication; they are coursework, not commercial engagements.
 
-### What Data Hides?
-[![Youth unemployment explainer video storyboard](projects/youth-unemployment/what-data-hides-final-storyboard.png)](projects/youth-unemployment/)
+## Education & professional background
 
-### Beyond the Pink Ribbon
-[![Breast cancer infographic](projects/breast-cancer/beyond-the-pink-ribbon-final.png)](projects/breast-cancer/)
+- **Ontario Tech University** — Master of Business Analytics and Artificial Intelligence, in progress
+- **Covenant University** — BSc Accounting, First Class Honours
+- **Chartered Accountant** · Former PwC assurance professional
 
-### Big Pharma vs. Big Food
-[![GLP-1 and food industry infographic](projects/glp1-food-industry/big-pharma-vs-big-food-final.png)](projects/glp1-food-industry/)
+## Contact
 
-### More Time to Care
-[![Ontario healthcare AI data story](projects/ontario-healthcare-ai/more-time-to-care-final.png)](projects/ontario-healthcare-ai/)
+[Connect on LinkedIn](https://www.linkedin.com/in/wittneymikenwoke/).
 
-## Approach
-
-Research and source evaluation · Chart selection · Visual hierarchy · Narrative development · Iterative design · Audience-centred communication
-
-These projects were developed through graduate coursework. Each project page provides context, design decisions and available deliverables. More Time to Care is collaborative coursework by Group Deer; the other projects are presented as individual coursework.
-
-[Connect with me on LinkedIn](https://www.linkedin.com/in/wittneymikenwoke/)
+All original project materials and source credits are retained. More Time to Care is collaborative coursework by Group Deer; other featured projects are individual coursework.

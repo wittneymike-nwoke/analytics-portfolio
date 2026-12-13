@@ -1,24 +1,25 @@
-# Degree in Hand, Job Still Pending
+# What Data Hides?
 
-**Visual storyboard | Labour markets | Employment**
+**Explainer video storyboard | Youth unemployment | Canadian labour markets**
 
 ## Objective
 
-Explore youth unemployment and the gap between educational attainment and employment opportunities through an evidence-led visual story.
+Follow Vera, a fictional recent graduate, as she navigates repeated job applications and eventually stops searching. The six-scene storyboard uses her experience to explain youth unemployment and the limitations of the headline unemployment rate.
 
 ## Design approach
 
-The storyboard uses narrative sequencing, chart selection, visual hierarchy and concise annotations to put the human experience at the centre of the data story.
+The storyboard combines hand-drawn illustrations, scene timing, voiceover scripts, on-screen directions and comparative charts to connect labour market statistics with a human story.
 
-## Implications
+## Final storyboard
 
-Educational attainment alone does not necessarily guarantee a smooth transition into work. The project invites readers to consider the challenges facing young job seekers and the importance of connecting education with employment opportunities.
+![What Data Hides? Final storyboard](what-data-hides-final-storyboard.png)
 
 ## Deliverables
 
-- [Storyboard document (PDF)](degree-in-hand-job-still-pending.pdf)
+- [Final storyboard (PNG)](what-data-hides-final-storyboard.png)
+- [Original storyboard (PDF)](degree-in-hand-job-still-pending.pdf)
 - [Additional project document (PDF)](degree-in-hand-job-still-pending-additional.pdf)
 
-Both submitted PDF files are retained. The second is labelled as an additional document pending confirmation of its specific role in the design process.
+**Source:** Statistics Canada, Labour Force Survey, September 2026, as cited in the storyboard.
 
 [Back to portfolio](../../README.md)

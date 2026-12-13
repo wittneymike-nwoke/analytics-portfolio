@@ -8,12 +8,15 @@ I combine a background in accounting, audit and assurance with graduate studies 
 
 | Project | Domain | Skills demonstrated |
 | --- | --- | --- |
-| [Degree in Hand, Job Still Pending](projects/youth-unemployment/) | Labour markets | Storyboarding, chart selection, narrative design |
+| [What Data Hides?](projects/youth-unemployment/) | Labour markets | Storyboarding, chart selection, narrative design |
 | [Beyond the Pink Ribbon](projects/breast-cancer/) | Public health | Comparative visualization, infographic redesign, source evaluation |
 | [Big Pharma vs. Big Food](projects/glp1-food-industry/) | Consumer behaviour & strategy | Market research, persuasive visualization, business implications |
 | [More Time to Care](projects/ontario-healthcare-ai/) | Healthcare operations & AI | Data storytelling, AI use cases, collaborative problem-solving |
 
 ## Selected visuals
+
+### What Data Hides?
+[![Youth unemployment explainer video storyboard](projects/youth-unemployment/what-data-hides-final-storyboard.png)](projects/youth-unemployment/)
 
 ### Beyond the Pink Ribbon
 [![Breast cancer infographic](projects/breast-cancer/beyond-the-pink-ribbon-final.png)](projects/breast-cancer/)

@@ -1,19 +1,15 @@
 # Big Pharma vs. Big Food
 
-## Project overview
-A persuasive business infographic exploring how GLP-1 medications, including Ozempic and Wegovy, may reshape consumer food purchasing and the strategic decisions of food companies.
+**Persuasive infographic · Consumer behaviour and business strategy**
 
-## Business question
-What happens to the food industry when some customers start eating less?
+How are GLP-1 medicines changing what consumers buy, eat and sell? This visual narrative connects market growth, international awareness, household spending and food companies' strategic responses.
 
-## Approach
-Connect pharmaceutical market growth, appetite-related behaviour changes and potential business responses into one global visual narrative. Distinguish observed evidence from potential future implications.
+## Design evolution
 
-## Strategic implications
-Food companies may adapt through smaller portions, new products and more targeted ways to reach shoppers.
+1. **Concept sketch:** Plan the narrative and visual comparisons.
+2. **Digital prototype:** Develop the charts and business implications.
+3. **Final infographic:** Refine the hierarchy, typography, explanatory notes and source labels.
 
-## Skills demonstrated
-Business research, consumer trend analysis, visual storytelling and iterative infographic design.
+The final design distinguishes awareness from medication use and self-reported category spending scores from actual revenue changes.
 
-## Deliverable
-Final infographic and design iterations (to be added).
+**Deliverables:** `big-pharma-vs-big-food-design-iterations.pdf` and `big-pharma-vs-big-food-final.png` (upload pending).

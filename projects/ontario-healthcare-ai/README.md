@@ -1,13 +1,15 @@
-# The Other Side of the Waiting Room
+# More Time to Care
 
-## Project overview
-A collaborative graduate data-storytelling project examining whether AI could help address Ontario's healthcare workforce challenges.
+**Data story · Artificial intelligence and healthcare operations**
 
-## Approach
-Use a patient journey to connect workforce pressures to opportunities for AI-assisted operations, including anticipating demand and improving patient flow. The story considers AI as a potential support for healthcare workers, not a substitute for professional judgement.
+Can AI ease Ontario's healthcare workforce shortage? This collaborative data story follows a patient and an early-career doctor through an emergency department to explain staffing gaps, burnout and opportunities for AI-assisted workflows.
 
-## Skills demonstrated
-Collaborative research, applied AI analysis, narrative design and communicating operational challenges.
+## Story and evidence
 
-## Attribution
-Group Deer — Ontario Tech University. This is a collaborative project, not an individual deliverable. Original slides are to be added following review of group publication permissions.
+The eight-panel storyboard contrasts patient experience with workforce pressures, then explores demand forecasting and AI-assisted documentation alongside privacy, consent and human oversight. Its central message is that AI should help healthcare workers spend more time caring, rather than replace them.
+
+**Sources:** CIHI, Statistics Canada, Humber River Health, AMS Healthcare, OntarioMD, Canada Health Infoway and Santis–Nanos, as documented in the storyboard.
+
+**Attribution:** Group Deer, Ontario Tech University. Collaborative coursework.
+
+**Deliverables:** `more-time-to-care-healthcare-ai-storyboard.pdf` and `more-time-to-care-final.png` (upload pending).

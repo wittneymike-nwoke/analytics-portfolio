@@ -1,89 +1,117 @@
 # Wittney Mike-Nwoke
 
-**Business Analytics & AI | Chartered Accountant | Former PwC Assurance Professional**
+**Finance · Business Analytics · Artificial Intelligence**
 
-I bring a finance and assurance background to business analytics, combining evidence-based problem-solving, financial and operational judgment, and clear communication. I am pursuing graduate studies in Business Analytics and Artificial Intelligence at Ontario Tech University, with interests in business intelligence, operations analytics and applied AI.
+Chartered Accountant (ICAN) | Former PwC Senior Associate | MBAI Candidate, Ontario Tech University
 
-[LinkedIn](https://www.linkedin.com/in/wittneymikenwoke/) · [Portfolio website source](index.html)
+My background is in accounting, audit and assurance, where understanding the numbers is only part of the job. You also need to know what they mean, where the risks are and what to do next. I’m now studying Business Analytics and Artificial Intelligence at Ontario Tech University, building on that experience with Python, statistics and data visualization.
 
-## Selected work
+This portfolio brings together projects in finance, consumer behaviour, public health and operations. I am particularly interested in business and data analytics roles where I can combine financial judgment with technical skills.
 
-Explore the business question, analytical approach, findings, design decisions and supporting deliverables in each case study.
+[Connect on LinkedIn](https://www.linkedin.com/in/wittneymikenwoke/) · [Portfolio website source](index.html)
+
+## Selected projects
 
 ### 01 · What Data Hides?
 
-**Labour market analytics** · Explainer video storyboard
+**Labour market analytics** | Visual storytelling
 
-What does the headline unemployment rate leave out? A six-scene story follows a fictional recent graduate through repeated job applications and eventual withdrawal from the labour force.
+A graduate can spend months looking for work and then disappear from the unemployment figures altogether. I used a six-scene story to explain why the unemployment rate does not tell us everything about the labour market.
 
-[<img src="projects/youth-unemployment/what-data-hides-final-storyboard.png" width="420" alt="What Data Hides? — final visualization">](projects/youth-unemployment/)
+**Key insight:** Unemployment and labour force participation need to be read together.
 
-[View case study](projects/youth-unemployment/) · [View final visual](projects/youth-unemployment/what-data-hides-final-storyboard.png)
+[<img src="projects/youth-unemployment/what-data-hides-final-storyboard.png" width="480" alt="What Data Hides? — project visual">](projects/youth-unemployment/)
+
+[View project](projects/youth-unemployment/) · [Final storyboard](projects/youth-unemployment/what-data-hides-final-storyboard.png) · [Storyboard PDF](projects/youth-unemployment/degree-in-hand-job-still-pending.pdf) · [Additional work](projects/youth-unemployment/degree-in-hand-job-still-pending-additional.pdf)
+
+*Data interpretation · Storyboarding · Visual communication*
 
 ### 02 · Beyond the Pink Ribbon
 
-**Public health analytics** · Infographic redesign
+**Public health** | Infographic redesign
 
-How can health statistics be redesigned to make comparisons clearer? A redesign of a Canadian Breast Cancer Network infographic, focusing on clearer comparisons, visual hierarchy and responsible communication of breast cancer evidence.
+Breast cancer statistics can be difficult to make sense of when the numbers compete for attention. I redesigned an existing infographic to make survival rates, age comparisons and global trends easier to read.
 
-[<img src="projects/breast-cancer/beyond-the-pink-ribbon-final.png" width="420" alt="Beyond the Pink Ribbon — final visualization">](projects/breast-cancer/)
+**Key insight:** A large percentage increase does not necessarily mean a high absolute incidence.
 
-[View case study](projects/breast-cancer/) · [View final visual](projects/breast-cancer/beyond-the-pink-ribbon-final.png)
+[<img src="projects/breast-cancer/beyond-the-pink-ribbon-final.png" width="480" alt="Beyond the Pink Ribbon — project visual">](projects/breast-cancer/)
+
+[View project](projects/breast-cancer/) · [Final infographic](projects/breast-cancer/beyond-the-pink-ribbon-final.png) · [Design process & iterations](projects/breast-cancer/beyond-the-pink-ribbon-design-case-study.pdf)
+
+*Comparative charts · Information design · Data literacy*
 
 ### 03 · Big Pharma vs. Big Food
 
-**Consumer and market intelligence** · Persuasive infographic
+**Consumer & market analytics** | Persuasive infographic
 
-How might GLP-1 medications reshape consumer food demand? An evidence-led business narrative linking the growth of appetite-suppressing medications to consumer spending signals and potential food-industry responses.
+What happens to the food industry when consumers start eating differently? I explored how GLP-1 medications could affect household food spending and what changing appetites might mean for food companies.
 
-[<img src="projects/glp1-food-industry/big-pharma-vs-big-food-final.png" width="420" alt="Big Pharma vs. Big Food — final visualization">](projects/glp1-food-industry/)
+**Key insight:** Smaller portions, product innovation and targeted marketing are possible responses to changing demand.
 
-[View case study](projects/glp1-food-industry/) · [View final visual](projects/glp1-food-industry/big-pharma-vs-big-food-final.png)
+[<img src="projects/glp1-food-industry/big-pharma-vs-big-food-final.png" width="480" alt="Big Pharma vs. Big Food — project visual">](projects/glp1-food-industry/)
+
+[View project](projects/glp1-food-industry/) · [Final infographic](projects/glp1-food-industry/big-pharma-vs-big-food-final.png) · [Design process & iterations](projects/glp1-food-industry/big-pharma-vs-big-food-design-iterations.pdf)
+
+*Market research · Business analysis · Data storytelling*
 
 ### 04 · More Time to Care
 
-**Healthcare operations & AI** · Collaborative data story
+**Healthcare operations & AI** | Group data story
 
-Where could AI help relieve pressure on Ontario’s healthcare workforce? A collaborative eight-panel data story contrasting the patient experience with staffing pressures and physician burnout, exploring AI as a support for care delivery.
+We looked at Ontario’s healthcare staffing pressures through the experiences of a patient and a healthcare worker. The story explores how AI might reduce administrative work and help staff spend more time on care.
 
-[<img src="projects/ontario-healthcare-ai/more-time-to-care-final.png" width="420" alt="More Time to Care — data story preview">](projects/ontario-healthcare-ai/)
+**Key insight:** AI can support healthcare workers, but it cannot replace investment in the workforce.
 
-[View case study](projects/ontario-healthcare-ai/) · [View preview](projects/ontario-healthcare-ai/more-time-to-care-final.png)
+[<img src="projects/ontario-healthcare-ai/more-time-to-care-final.png" width="480" alt="More Time to Care — project visual">](projects/ontario-healthcare-ai/)
+
+[View project](projects/ontario-healthcare-ai/) · [Data story preview](projects/ontario-healthcare-ai/more-time-to-care-final.png) · [Supporting storyboard](projects/ontario-healthcare-ai/more-time-to-care-healthcare-ai-storyboard.pptx)
+
+*Operations analysis · AI applications · Data storytelling*
 
 ### 05 · Road Safety and Traffic Accident Analysis in Canada
 
-**Group project | Python, Pandas and data visualization**
+**Python & statistical analysis** | Group research project
 
-For our Programming and Data Processing course, we worked with Canadian road collision data from 2011 to 2020. We wanted to understand when accidents happen, how serious they are and which factors are linked to fatal outcomes. One interesting finding was that injury collisions fell sharply in 2020, but the proportion of fatal collisions increased.
+Our team analysed ten years of Canadian collision records, covering over 1.13 million reported crashes. We compared accident frequency and severity, and checked unusual patterns in the data against official statistics.
 
-[<img src="projects/road-safety/road-safety-overview.svg" width="420" alt="Injury collisions and fatal collision percentages in 2019 and 2020">](projects/road-safety/)
+**Key insight:** In 2020, injury collisions fell 23.9%, but the proportion of fatal collisions rose from 1.55% to 2.00%.
 
-[View project](projects/road-safety/) · [Notebook](projects/road-safety/Programming_Final_Project.ipynb) · [Report](projects/road-safety/road-safety-report.pdf) · [Presentation](projects/road-safety/road-safety-presentation.pptx)
+[<img src="projects/road-safety/road-safety-overview.svg" width="480" alt="Road Safety and Traffic Accident Analysis in Canada — project visual">](projects/road-safety/)
+
+[View project](projects/road-safety/) · [Research report](projects/road-safety/road-safety-report.pdf) · [Python notebook](projects/road-safety/Programming_Final_Project.ipynb) · [Presentation](projects/road-safety/road-safety-presentation.pptx) · [Chart](projects/road-safety/road-safety-overview.svg)
+
+*Python · Pandas · Data validation · Statistical testing*
 
 ### 06 · Accounts Receivable Aging Analysis
 
-**Finance analytics | Python and data visualization**
+**Finance & working capital** | Practice project · simulated data
 
-This practice project looks at unpaid customer invoices and how long they have been overdue. Using a sample invoice ledger, the analysis calculates outstanding balances, groups them by age and identifies customers that should be followed up with first.
+A finance team needs to know not only how much customers owe, but which invoices need attention first. This practice case uses 96 fictional invoices to reconcile unpaid balances and identify collection priorities.
 
-[<img src="projects/receivables-analytics/receivables-dashboard.svg" width="420" alt="Outstanding invoice balances by aging period">](projects/receivables-analytics/)
+**Key insight:** Three customer accounts hold 48.1% of the simulated balances more than 60 days overdue.
 
-[View project](projects/receivables-analytics/) · [Chart](projects/receivables-analytics/receivables-dashboard.svg) · [Python script](projects/receivables-analytics/analysis.py) · [Sample data](projects/receivables-analytics/synthetic-invoices.csv)
+[<img src="projects/receivables-analytics/receivables-dashboard.svg" width="480" alt="Accounts Receivable Aging Analysis — project visual">](projects/receivables-analytics/)
 
-## Capabilities
+[View project](projects/receivables-analytics/) · [Aging chart](projects/receivables-analytics/receivables-dashboard.svg) · [Python script](projects/receivables-analytics/analysis.py) · [Sample data](projects/receivables-analytics/synthetic-invoices.csv)
 
-| Business & finance | Analytics & AI | Communication |
+*Python · Financial analysis · Reconciliation · Visualization*
+
+
+## What I bring
+
+| Finance & business | Analytics | Communication |
 | --- | --- | --- |
-| Audit and assurance, financial analysis, risk assessment | Data interpretation, exploratory analysis, market research, AI use-case evaluation | Chart selection, information design, data storytelling, stakeholder communication |
+| Financial analysis, audit and assurance, risk assessment, internal controls | Python, Pandas, exploratory analysis, statistical testing, data validation | Data visualization, research synthesis, presentations, stakeholder communication |
 
-Developing additional technical skills through graduate coursework, including Python and data analysis. The projects above demonstrate applied research and visual communication; they are academic or simulated practice projects, not commercial engagements.
+## Background
 
-## Education & professional background
-
-- **Ontario Tech University** — Master of Business Analytics and Artificial Intelligence, in progress
+- **Ontario Tech University** — Master of Business Analytics and Artificial Intelligence (in progress)
 - **Covenant University** — BSc Accounting, First Class Honours
-- **Chartered Accountant** · Former PwC assurance professional
+- **PwC** — Former Senior Associate, Assurance; PwC Award for Excellence (2025)
+- **ICAN** — Chartered Accountant
 
-## Contact
+## Let's connect
 
-[Connect on LinkedIn](https://www.linkedin.com/in/wittneymikenwoke/).
+I am interested in Summer 2027 opportunities in business analytics, data analytics and related roles.
+
+[LinkedIn](https://www.linkedin.com/in/wittneymikenwoke/)

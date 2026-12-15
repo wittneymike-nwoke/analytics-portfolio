@@ -4,25 +4,23 @@
 
 Group Deer · Collaborative coursework · Ontario Tech University
 
-## Business question
+## The story
 
-Where could AI help relieve pressure on Ontario’s healthcare workforce?
-
-A collaborative eight-panel data story contrasting the patient experience with staffing pressures and physician burnout, exploring AI as a support for care delivery.
+The waiting room is only one side of the healthcare experience. Our group explored the pressures facing both patients and healthcare workers in Ontario, and considered where AI could make a practical difference.
 
 ## Data story preview
 
 ![More Time to Care — preview](more-time-to-care-final.png)
 
-## Analytical and design approach
+## Our approach
 
-Connect workforce evidence to practical AI use cases, including demand forecasting and documentation assistance; consider privacy, consent and human oversight.
+We connected workforce data with examples of AI-supported demand forecasting and clinical documentation, while considering patient privacy, consent and human oversight.
 
-## Key insight
+## The takeaway
 
 AI may help redirect time toward patient care when integrated into suitable workflows with reliable data, appropriate oversight and safeguards.
 
-## Interpretation and limitations
+## What this project does not claim
 
 The project explores potential applications; it does not claim to have deployed an AI system or measured clinical impact.
 

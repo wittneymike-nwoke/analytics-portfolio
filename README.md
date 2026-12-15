@@ -50,6 +50,16 @@ Where could AI help relieve pressure on Ontario’s healthcare workforce? A coll
 
 [View case study](projects/ontario-healthcare-ai/) · [View final visual](projects/ontario-healthcare-ai/more-time-to-care-final.png)
 
+### 05 · Road Safety and Traffic Accident Analysis in Canada
+
+**Python & statistical analysis** · Collaborative academic project
+
+Does a decline in collisions necessarily mean safer roads? A team analysis of ten years of Transport Canada data, covering 2.93 million raw person-related rows and 1.14 million reported collisions, with data validation, sensitivity analysis and statistical comparisons.
+
+[<img src="projects/road-safety/road-safety-overview.svg" width="420" alt="Road safety — collision frequency and fatal proportion">](projects/road-safety/)
+
+[View case study](projects/road-safety/) · [View visual](projects/road-safety/road-safety-overview.svg)
+
 ## Capabilities
 
 | Business & finance | Analytics & AI | Communication |
@@ -68,4 +78,4 @@ Developing additional technical skills through graduate coursework, including Py
 
 [Connect on LinkedIn](https://www.linkedin.com/in/wittneymikenwoke/).
 
-All original project materials and source credits are retained. More Time to Care is collaborative coursework by Group Deer; other featured projects are individual coursework.
+All original project materials and source credits are retained. More Time to Care (Group Deer) and Road Safety and Traffic Accident Analysis in Canada (Group 15) are collaborative coursework; the first three featured projects are individual coursework.

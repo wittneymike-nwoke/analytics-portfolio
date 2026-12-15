@@ -4,25 +4,23 @@
 
 Individual coursework · Ontario Tech University
 
-## Business question
+## The business question
 
-How might GLP-1 medications reshape consumer food demand?
-
-An evidence-led business narrative linking the growth of appetite-suppressing medications to consumer spending signals and potential food-industry responses.
+GLP-1 medications are changing conversations about appetite and consumption. I wanted to explore what those changes could mean for the food industry, from household spending to product strategy.
 
 ## Final deliverable
 
 ![Big Pharma vs. Big Food — final visual](big-pharma-vs-big-food-final.png)
 
-## Analytical and design approach
+## From research to infographic
 
-Synthesize secondary market research, international awareness measures and household spending signals; develop the infographic from a concept sketch through digital prototypes to final design.
+I brought together market research, international awareness measures and household spending signals. The final visual grew out of a hand sketch and subsequent design iterations.
 
-## Key insight
+## What businesses could consider
 
 Smaller portions, product innovation and more targeted marketing are potential strategic responses to evolving consumer preferences.
 
-## Interpretation and limitations
+## A note on the evidence
 
 Awareness is not medication uptake, and self-reported spending scores are not measured revenue changes. Strategic implications are hypotheses, not revenue forecasts.
 

@@ -10,6 +10,17 @@ This portfolio brings together projects in finance, consumer behaviour, public h
 
 [Connect on LinkedIn](https://www.linkedin.com/in/wittneymikenwoke/) · [Portfolio website source](index.html)
 
+## Explore the portfolio
+
+| Project | Focus |
+| --- | --- |
+| 01 · [What Data Hides?](projects/youth-unemployment/) | Labour market storytelling |
+| 02 · [Beyond the Pink Ribbon](projects/breast-cancer/) | Health infographic redesign |
+| 03 · [Big Pharma vs. Big Food](projects/glp1-food-industry/) | Consumer and market analytics |
+| 04 · [More Time to Care](projects/ontario-healthcare-ai/) | Healthcare operations and AI |
+| 05 · [Road Safety and Traffic Accident Analysis in Canada](projects/road-safety/) | Python and statistical analysis |
+| 06 · [Accounts Receivable Aging Analysis](projects/receivables-analytics/) | Finance and working capital |
+
 ## Selected projects
 
 ### 01 · What Data Hides?

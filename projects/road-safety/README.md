@@ -46,6 +46,15 @@ Python · pandas · NumPy · Matplotlib · Seaborn · SciPy · Jupyter Notebook
 - [Transport Canada — National Collision Database](https://open.canada.ca/data/en/dataset/1eb9eba7-71d1-4b30-9fb1-30cbdab7e63a)
 - [Canadian Motor Vehicle Traffic Collision Statistics: 2021](https://tc.canada.ca/en/road-transportation/statistics-data/canadian-motor-vehicle-traffic-collision-statistics-2021/canadian-motor-vehicle-traffic-collision-statistics-2021)
 
+## Project deliverables
+
+- [Python Jupyter notebook](Programming_Final_Project.ipynb)
+- [Final research report (PDF)](road-safety-report.pdf)
+- [Final presentation (PowerPoint)](road-safety-presentation.pptx)
+- [Technical documentation and setup](technical-readme.md)
+
+The annual raw data files are available from the source dataset above rather than duplicated in this repository.
+
 ## Attribution
 
 This case study summarizes collaborative coursework by Group 15 for Programming and Data Processing at Ontario Tech University. Findings and methods are attributed to the team; individual responsibilities are not specified in the submitted report. The overview graphic is a portfolio adaptation of the team's reported results.

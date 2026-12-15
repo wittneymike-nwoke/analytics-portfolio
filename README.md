@@ -60,13 +60,23 @@ Does a decline in collisions necessarily mean safer roads? A team analysis of te
 
 [View case study](projects/road-safety/) · [View visual](projects/road-safety/road-safety-overview.svg) · [Notebook](projects/road-safety/Programming_Final_Project.ipynb) · [Report](projects/road-safety/road-safety-report.pdf) · [Presentation](projects/road-safety/road-safety-presentation.pptx)
 
+### 06 · Where Is Cash Getting Stuck?
+
+**Finance & working capital analytics** · AI-assisted independent practice project
+
+Which receivables should a finance team prioritize? A simulated invoice ledger is reconciled, segmented by aging and ranked by customer exposure to inform a targeted collections plan.
+
+[<img src="projects/receivables-analytics/receivables-dashboard.svg" width="420" alt="Receivables aging and collection priorities dashboard">](projects/receivables-analytics/)
+
+[View case study](projects/receivables-analytics/) · [View dashboard](projects/receivables-analytics/receivables-dashboard.svg) · [Python analysis](projects/receivables-analytics/analysis.py) · [Synthetic dataset](projects/receivables-analytics/synthetic-invoices.csv)
+
 ## Capabilities
 
 | Business & finance | Analytics & AI | Communication |
 | --- | --- | --- |
 | Audit and assurance, financial analysis, risk assessment | Data interpretation, exploratory analysis, market research, AI use-case evaluation | Chart selection, information design, data storytelling, stakeholder communication |
 
-Developing additional technical skills through graduate coursework, including Python and data analysis. The projects above demonstrate applied research and visual communication; they are coursework, not commercial engagements.
+Developing additional technical skills through graduate coursework, including Python and data analysis. The projects above demonstrate applied research and visual communication; they are academic or simulated practice projects, not commercial engagements.
 
 ## Education & professional background
 
@@ -78,4 +88,4 @@ Developing additional technical skills through graduate coursework, including Py
 
 [Connect on LinkedIn](https://www.linkedin.com/in/wittneymikenwoke/).
 
-All original project materials and source credits are retained. More Time to Care (Group Deer) and Road Safety and Traffic Accident Analysis in Canada (Group 15) are collaborative coursework; the first three featured projects are individual coursework.
+All original project materials and source credits are retained. More Time to Care (Group Deer) and Road Safety and Traffic Accident Analysis in Canada (Group 15) are collaborative coursework; the first three featured projects are individual coursework. Where Is Cash Getting Stuck? is an AI-assisted practice case using synthetic data.

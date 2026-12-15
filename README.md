@@ -58,7 +58,7 @@ Does a decline in collisions necessarily mean safer roads? A team analysis of te
 
 [<img src="projects/road-safety/road-safety-overview.svg" width="420" alt="Road safety — collision frequency and fatal proportion">](projects/road-safety/)
 
-[View case study](projects/road-safety/) · [View visual](projects/road-safety/road-safety-overview.svg)
+[View case study](projects/road-safety/) · [View visual](projects/road-safety/road-safety-overview.svg) · [Notebook](projects/road-safety/Programming_Final_Project.ipynb) · [Report](projects/road-safety/road-safety-report.pdf) · [Presentation](projects/road-safety/road-safety-presentation.pptx)
 
 ## Capabilities
 

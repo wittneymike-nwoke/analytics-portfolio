@@ -75,7 +75,7 @@ We looked at Ontario’s healthcare staffing pressures through the experiences o
 
 [<img src="projects/ontario-healthcare-ai/more-time-to-care-final.png" width="480" alt="More Time to Care — project visual">](projects/ontario-healthcare-ai/)
 
-[View project](projects/ontario-healthcare-ai/) · [Data story preview](projects/ontario-healthcare-ai/more-time-to-care-final.png) · [Supporting storyboard](projects/ontario-healthcare-ai/more-time-to-care-healthcare-ai-storyboard.pptx)
+[View project](projects/ontario-healthcare-ai/) · [Final presentation (PowerPoint)](projects/ontario-healthcare-ai/more-time-to-care-final-presentation.pptx) · [Storyboard preview](projects/ontario-healthcare-ai/more-time-to-care-final.png)
 
 *Operations analysis · AI applications · Data storytelling*
 

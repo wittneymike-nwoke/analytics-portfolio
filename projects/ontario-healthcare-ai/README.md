@@ -8,7 +8,11 @@ Group Deer · Collaborative coursework · Ontario Tech University
 
 The waiting room is only one side of the healthcare experience. Our group explored the pressures facing both patients and healthcare workers in Ontario, and considered where AI could make a practical difference.
 
-## Data story preview
+## Final presentation
+
+[View the final 10-slide PowerPoint — Can AI give Ontario’s health workers more time to care?](more-time-to-care-final-presentation.pptx)
+
+## Supporting storyboard
 
 ![More Time to Care — preview](more-time-to-care-final.png)
 
@@ -30,12 +34,12 @@ Operational analysis · AI use-case framing · Data storytelling · Collaboratio
 
 ## Project files
 
-- [Data story preview (PNG)](more-time-to-care-final.png)
-- [Supporting storyboard (PowerPoint)](more-time-to-care-healthcare-ai-storyboard.pptx)
+- [Final presentation (PowerPoint)](more-time-to-care-final-presentation.pptx)
+- [Supporting storyboard (PNG)](more-time-to-care-final.png)
 
 ## Evidence and attribution
 
-CIHI, Statistics Canada, Humber River Health, AMS Healthcare, OntarioMD, Canada Health Infoway and Santis–Nanos, as documented in the storyboard.
+CIHI, Statistics Canada, Humber River Health, AMS Healthcare, OntarioMD, Canada Health Infoway and Santis–Nanos, as documented in the final presentation.
 
 Collaborative graduate coursework by Group Deer. The deliverable represents the team's work.
 

@@ -87,5 +87,3 @@ Developing additional technical skills through graduate coursework, including Py
 ## Contact
 
 [Connect on LinkedIn](https://www.linkedin.com/in/wittneymikenwoke/).
-
-All original project materials and source credits are retained. More Time to Care (Group Deer) and Road Safety and Traffic Accident Analysis in Canada (Group 15) are collaborative coursework; the first three featured projects are individual coursework. Accounts Receivable Aging Analysis is an AI-assisted practice project using simulated invoice data.

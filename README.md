@@ -52,23 +52,23 @@ Where could AI help relieve pressure on Ontario’s healthcare workforce? A coll
 
 ### 05 · Road Safety and Traffic Accident Analysis in Canada
 
-**Python & statistical analysis** · Collaborative academic project
+**Group project | Python, Pandas and data visualization**
 
-Does a decline in collisions necessarily mean safer roads? A team analysis of ten years of Transport Canada data, covering 2.93 million raw person-related rows and 1.14 million reported collisions, with data validation, sensitivity analysis and statistical comparisons.
+For our Programming and Data Processing course, we worked with Canadian road collision data from 2011 to 2020. We wanted to understand when accidents happen, how serious they are and which factors are linked to fatal outcomes. One interesting finding was that injury collisions fell sharply in 2020, but the proportion of fatal collisions increased.
 
-[<img src="projects/road-safety/road-safety-overview.svg" width="420" alt="Road safety — collision frequency and fatal proportion">](projects/road-safety/)
+[<img src="projects/road-safety/road-safety-overview.svg" width="420" alt="Injury collisions and fatal collision percentages in 2019 and 2020">](projects/road-safety/)
 
-[View case study](projects/road-safety/) · [View visual](projects/road-safety/road-safety-overview.svg) · [Notebook](projects/road-safety/Programming_Final_Project.ipynb) · [Report](projects/road-safety/road-safety-report.pdf) · [Presentation](projects/road-safety/road-safety-presentation.pptx)
+[View project](projects/road-safety/) · [Notebook](projects/road-safety/Programming_Final_Project.ipynb) · [Report](projects/road-safety/road-safety-report.pdf) · [Presentation](projects/road-safety/road-safety-presentation.pptx)
 
-### 06 · Where Is Cash Getting Stuck?
+### 06 · Accounts Receivable Aging Analysis
 
-**Finance & working capital analytics** · AI-assisted independent practice project
+**Finance analytics | Python and data visualization**
 
-Which receivables should a finance team prioritize? A simulated invoice ledger is reconciled, segmented by aging and ranked by customer exposure to inform a targeted collections plan.
+This practice project looks at unpaid customer invoices and how long they have been overdue. Using a sample invoice ledger, the analysis calculates outstanding balances, groups them by age and identifies customers that should be followed up with first.
 
-[<img src="projects/receivables-analytics/receivables-dashboard.svg" width="420" alt="Receivables aging and collection priorities dashboard">](projects/receivables-analytics/)
+[<img src="projects/receivables-analytics/receivables-dashboard.svg" width="420" alt="Outstanding invoice balances by aging period">](projects/receivables-analytics/)
 
-[View case study](projects/receivables-analytics/) · [View dashboard](projects/receivables-analytics/receivables-dashboard.svg) · [Python analysis](projects/receivables-analytics/analysis.py) · [Synthetic dataset](projects/receivables-analytics/synthetic-invoices.csv)
+[View project](projects/receivables-analytics/) · [Chart](projects/receivables-analytics/receivables-dashboard.svg) · [Python script](projects/receivables-analytics/analysis.py) · [Sample data](projects/receivables-analytics/synthetic-invoices.csv)
 
 ## Capabilities
 
@@ -88,4 +88,4 @@ Developing additional technical skills through graduate coursework, including Py
 
 [Connect on LinkedIn](https://www.linkedin.com/in/wittneymikenwoke/).
 
-All original project materials and source credits are retained. More Time to Care (Group Deer) and Road Safety and Traffic Accident Analysis in Canada (Group 15) are collaborative coursework; the first three featured projects are individual coursework. Where Is Cash Getting Stuck? is an AI-assisted practice case using synthetic data.
+All original project materials and source credits are retained. More Time to Care (Group Deer) and Road Safety and Traffic Accident Analysis in Canada (Group 15) are collaborative coursework; the first three featured projects are individual coursework. Accounts Receivable Aging Analysis is an AI-assisted practice project using simulated invoice data.

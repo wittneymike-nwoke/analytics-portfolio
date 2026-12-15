@@ -10,9 +10,9 @@ Where could AI help relieve pressure on Ontario’s healthcare workforce?
 
 A collaborative eight-panel data story contrasting the patient experience with staffing pressures and physician burnout, exploring AI as a support for care delivery.
 
-## Final deliverable
+## Data story preview
 
-![More Time to Care — final visual](more-time-to-care-final.png)
+![More Time to Care — preview](more-time-to-care-final.png)
 
 ## Analytical and design approach
 
@@ -32,8 +32,8 @@ Operational analysis · AI use-case framing · Data storytelling · Collaboratio
 
 ## Project files
 
-- [Final data story (PNG)](more-time-to-care-final.png)
-- [Healthcare AI storyboard (PowerPoint)](more-time-to-care-healthcare-ai-storyboard.pptx)
+- [Data story preview (PNG)](more-time-to-care-final.png)
+- [Supporting storyboard (PowerPoint)](more-time-to-care-healthcare-ai-storyboard.pptx)
 
 ## Evidence and attribution
 

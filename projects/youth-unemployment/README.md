@@ -4,25 +4,23 @@
 
 Individual coursework · Ontario Tech University
 
-## Business question
+## The story behind the numbers
 
-What does the headline unemployment rate leave out?
-
-A six-scene story follows a fictional recent graduate through repeated job applications and eventual withdrawal from the labour force.
+What happens to the unemployment rate when someone gives up looking for work? This storyboard follows Vera, a fictional recent graduate, through that experience.
 
 ## Final deliverable
 
 ![What Data Hides? — final visual](what-data-hides-final-storyboard.png)
 
-## Analytical and design approach
+## How I told the story
 
-Combine a fictional narrative, comparative charts, scene timing, voiceover and on-screen directions to explain the relationship between unemployment and labour force participation.
+I used a fictional character, comparative charts, scene timing and voiceover to make the distinction between unemployment and labour force participation easier to understand.
 
-## Key insight
+## The takeaway
 
 When someone stops actively looking for work, the unemployment rate alone may not capture their experience. Participation and unemployment measures should be interpreted together.
 
-## Interpretation and limitations
+## A note on the data
 
 Vera is a fictional character; the storyboard illustrates a statistical concept rather than documenting an individual or establishing causality.
 

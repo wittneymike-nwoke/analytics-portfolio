@@ -46,9 +46,9 @@ How might GLP-1 medications reshape consumer food demand? An evidence-led busine
 
 Where could AI help relieve pressure on Ontario’s healthcare workforce? A collaborative eight-panel data story contrasting the patient experience with staffing pressures and physician burnout, exploring AI as a support for care delivery.
 
-[<img src="projects/ontario-healthcare-ai/more-time-to-care-final.png" width="420" alt="More Time to Care — final visualization">](projects/ontario-healthcare-ai/)
+[<img src="projects/ontario-healthcare-ai/more-time-to-care-final.png" width="420" alt="More Time to Care — data story preview">](projects/ontario-healthcare-ai/)
 
-[View case study](projects/ontario-healthcare-ai/) · [View final visual](projects/ontario-healthcare-ai/more-time-to-care-final.png)
+[View case study](projects/ontario-healthcare-ai/) · [View preview](projects/ontario-healthcare-ai/more-time-to-care-final.png)
 
 ### 05 · Road Safety and Traffic Accident Analysis in Canada
 

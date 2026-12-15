@@ -1,66 +1,40 @@
-# Where Is Cash Getting Stuck?
+# Accounts Receivable Aging Analysis
 
-**Finance analytics · Accounts receivable · AI-assisted independent practice project · December 2026**
+Finance analytics practice project | November 2026 data snapshot
 
-![Accounts receivable aging dashboard](receivables-dashboard.svg)
+## About the project
 
-## Business question
+An accounts receivable report helps a business understand how much money customers owe and which payments are overdue. This example uses a simulated ledger of 96 invoices across 12 fictional customer accounts to show how an aging analysis can support collection decisions.
 
-A company can report revenue and still struggle to collect cash. Which outstanding invoices deserve attention first, and how can a finance team translate an aging report into a targeted collections plan?
+![Outstanding receivables by aging period](receivables-dashboard.svg)
 
-## Data and scope
+## Analysis
 
-A synthetic ledger of 96 invoices across 12 fictional customer accounts was generated for this demonstration. All amounts are in CAD; the snapshot is 30 November 2026. The data do not describe any real company, client or employer. The ledger includes invoice identifiers, customer identifiers, dates, invoice values and payments applied as of the snapshot.
+The Python script calculates unpaid balances by subtracting payments from invoice amounts. It then groups the remaining balances by days past due and checks that the aging report agrees with the total ledger balance. Customers are ranked by the amount they owe on invoices more than 60 days overdue.
 
-## Analytical approach
-
-1. Validate invoice IDs, date ordering and payment amounts.
-2. Calculate outstanding balance as invoice amount less applied payments; classify invoices by days past due (current, 1–30, 31–60, 61–90 and 90+).
-3. Reconcile the aging buckets to the ledger balance and the customer-level balances over 60 days past due to the aging total.
-4. Rank customers by overdue balances older than 60 days and model an illustrative collection scenario.
+| Summary | CAD |
+| --- | ---: |
+| Total invoices | $1,086,800 |
+| Payments received | $353,125 |
+| Outstanding balance | $733,675 |
+| Overdue balance | $601,975 |
+| More than 60 days overdue | $220,850 |
 
 ## Findings
 
-| Metric | Value |
-| --- | ---: |
-| Total invoiced | $1,086,800 |
-| Payments applied | $353,125 |
-| Outstanding receivables | $733,675 |
-| Overdue receivables | $601,975 (82.0% of outstanding) |
-| Over 60 days past due | $220,850 (30.1% of outstanding) |
-| Top three customers' share of balances over 60 days | 48.1% |
+About 82% of outstanding receivables are overdue. Customers C04, C02 and C11 account for 48.1% of balances more than 60 days past due. These accounts would be a reasonable starting point for follow-up, after checking for disputed invoices or agreed payment arrangements.
 
-1. C04: $41,300 over 60 days past due.
-2. C02: $37,550 over 60 days past due.
-3. C11: $27,350 over 60 days past due.
+A simple scenario tests what would happen if 25% of balances more than 60 days overdue and 10% of balances 1–60 days overdue were collected. Under those assumptions, collections would amount to $93,325. This is an illustration rather than a forecast.
 
-Aging reveals where collection effort can be focused. The largest three customer balances over 60 days represent 48.1% of that aging segment. Prioritizing these accounts provides a starting point, not a prediction of recoverability.
+## Project files
 
-## Decision and recommended action
+- [Aging chart](receivables-dashboard.svg)
+- [Sample invoice ledger (CSV)](synthetic-invoices.csv)
+- [Python script](analysis.py)
+- [Analysis results](results.json)
 
-- Assign the oldest material invoices to collection owners; verify disputes, credits, payment promises and contact history before escalation.
-- Review customers with high balances over 60 days first, while maintaining reminders on newer overdue invoices.
-- Track collected cash, overdue balance and movement between aging bands weekly.
+To reproduce the figures, save the CSV, JSON and Python script in the same folder and run `python analysis.py`. No additional Python packages are needed.
 
-An illustrative scenario assumes recovery of 25% of balances over 60 days and 10% of balances 1–60 days overdue, generating **$93,325** in hypothetical cash collections. This is a sensitivity exercise, not a forecast or a write-off estimate.
-
-## Visual design
-
-The dashboard opens with three decision-relevant metrics. Horizontal bars compare balances on zero baselines, and muted teal and terracotta distinguish newer balances from older overdue amounts. The customer ranking connects the descriptive analysis to action. Direct labels show amounts; the footer explicitly identifies the data as synthetic.
-
-## Limitations
-
-The ledger is simulated and captures one snapshot only. It does not contain disputes, credit risk, payment history or historical snapshots. It cannot support DSO trends, probability-of-default estimates or causal conclusions. A real collection plan would require those data and appropriate approval.
-
-## Reproduce the analysis
-
-Download the CSV, results JSON and script into the same directory, then run `python analysis.py`. The standard-library Python script validates the ledger, calculates the figures and checks them against the published results. No third-party libraries are required.
-
-- [Dashboard (SVG)](receivables-dashboard.svg)
-- [Synthetic invoice dataset (CSV)](synthetic-invoices.csv)
-- [Python analysis](analysis.py)
-- [Calculated results (JSON)](results.json)
-
-**Attribution:** AI-assisted practice case generated for portfolio development, using fictional data. Review, rerun and adapt the analysis before representing it as independent coursework; follow course rules on AI assistance.
+**Note:** This is an AI-assisted practice example with fictional data, not an analysis of a real business. It uses a single reporting date and does not include payment history or customer disputes.
 
 [Back to portfolio](../../README.md)
